@@ -1,0 +1,14 @@
+name "nuprint"
+description "@nogc API for generating documents for print"
+authors "Luna"
+copyright "Copyright © 2026, Luna"
+license "BSL-1.0"
+
+dependency "nulib" version=">=0.3.12"
+dependency "numem" version=">=1.6.4"
+dependency "inmath" version=">=1.3.2"
+dependency "gamut" version=">=3.3.5"
+dependency "hairetsu" version=">=0.5.1"
+
+targetPath "out/"
+workingDirectory "out/"
